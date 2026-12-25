@@ -1,0 +1,14 @@
+{
+  "name": "galaxy-watch-bluetooth-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A student web project demonstrating Web Bluetooth connectivity and smartwatch data retrieval.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
